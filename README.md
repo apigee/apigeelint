@@ -43,7 +43,7 @@ You can install apigeellint using npm. But, there is a minimum version of `npm` 
 
 Help
 
-```sh
+```text
 apigeelint -h
 Usage: apigeelint [options]
 
@@ -68,7 +68,7 @@ Options:
 ```
 
 Example:
-```sh
+```text
 apigeelint -s sampleProxy/apiproxy -f table.js
 ```
 
@@ -80,7 +80,7 @@ Possible formatters are: "json.js" (the default), "stylish.js", "compact.js", "c
 ## Examples
 
 ### Basic usage: ingest from a directory
-```sh
+```text
 apigeelint -f table.js -s path/to/your/apiproxy
 ```
 
@@ -147,19 +147,19 @@ path, this will fail.
 #### Variations
 
 1. To tell apigeelint to skip invocation of `gcloud`, specify a token you have obtained previously:
-   ```sh
+   ```text
    apigeelint -f table.js -d org:ORG-NAME,api:NAME-OF-APIPROXY,token:ACCESS_TOKEN_HERE
    ```
 
    In this case, apigeelint does not try to use `gcloud` to obtain an access token.
 
 2. To tell apigeelint to download a particular revision to scan, specify the `rev:` segment:
-   ```sh
+   ```text
    apigeelint -f table.js -d org:ORG-NAME,api:NAME-OF-APIPROXY,rev:4
    ```
 
 3. To combine the prior two examples, specify a token and a revision:
-   ```sh
+   ```text
    apigeelint -f table.js -d org:ORG-NAME,api:NAME-OF-APIPROXY,rev:4,token:ACCESS_TOKEN_HERE
    ```
 
@@ -167,7 +167,7 @@ path, this will fail.
    revision that is deployed in a particular environment, specify the `env:`
    segment:
 
-   ```sh
+   ```text
    apigeelint -f table.js -d org:ORG-NAME,api:NAME-OF-APIPROXY,env:stg
    ```
 
@@ -243,7 +243,7 @@ work in Apigee X, and vice versa.  Apigeelint uses the `--profile` option to
 allow the user to configure which target environment is intended: Edge
 (`--profile apigee`) or X/hybrid (`--profile apigeex`). The default is `apigee`.
 
-```sh
+```text
 # lint a proxy that will be used in Apigee X/hybrid
 apigeelint -f table.js --profile apigeex -s path/to/your/apiproxy
 
