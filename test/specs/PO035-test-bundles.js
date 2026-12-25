@@ -130,7 +130,23 @@ const testCases = [
     },
   },
   {
+    testname: "fail-test4",
+    profile: "apigeex",
+    expectErrors: true,
+    expected: {
+      "Quota-1.xml": [
+        "The stepName attribute refers to an OAuthV2 policy with the wrong Operation.",
+      ],
+    },
+  },
+  {
     testname: "pass-test1",
+    profile: "apigeex",
+    expectErrors: false,
+    expected: null,
+  },
+  {
+    testname: "pass-test2",
     profile: "apigeex",
     expectErrors: false,
     expected: null,
