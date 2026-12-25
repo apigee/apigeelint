@@ -1,0 +1,3 @@
+<OAuthV2 name='OA-Token'>
+  <Operation>GenerateAccessToken</Operation>
+</OAuthV2>
